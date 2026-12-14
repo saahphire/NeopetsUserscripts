@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Neopets: Battleground of the Obelisk Boon Reminder
 // @namespace    https://github.com/saahphire/NeopetsUserscripts
-// @version      1.0.3
+// @version      1.0.4
 // @description  Adds a button that shows all boons and descriptions for a faction. Adds descriptions for boons when your faction wins.
 // @author       saahphire
 // @homepageURL  https://github.com/saahphire/NeopetsUserscripts
@@ -101,7 +101,9 @@ const boons = {
     'Right Round Round Round': 'Spin wheels one additional time before waiting between spins',
     'Scratch Master': 'Buy one additional stractchcard before waiting between purchases',
     'Strength of Mind': 'May use the move "Mind Blast" while the boon is active',
-    'That Millionaire Feeling': 'Broken. Do not pick.'
+    'That Millionaire Feeling': 'Broken. Do not pick.',
+    'Full Pockets': 'Additional Neopoints received from Premium Space Faerie Scratchcards.',
+    'Premium Dreamium': 'Broken. Do not pick.'
 }
 
 const css = `<style>
